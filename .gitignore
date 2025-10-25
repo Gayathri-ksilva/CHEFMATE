@@ -1,0 +1,4 @@
+ECHO is on.
+/backend/vendor/
+/desktop/node_modules/
+.env
